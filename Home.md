@@ -53,24 +53,23 @@ The following is an overview of the prioritization of the high level use cases.
 For more in depth prioritization on the use cases and features see the [Priority Reasoning](https://github.com/users/MystiriodisLykos/projects/3/views/7?filterQuery=&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=Title) in the project page.
 
 ### High
-[[#UC2 Manage Guests]], Several of the other use cases depend on there being guests to add so we need its functionality.
+[UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1), Several of the other use cases depend on there being guests to add so we need its functionality.
 
-[[#UC5 Manage Notes on event]], much of the other use cases can be done through this system with additional manual work.
+[UC4: Note Management](https://github.com/MystiriodisLykos/CS-690/issues/4), much of the other use cases can be done through this system with additional manual work.
 e.g. Expenses can be notes the end user just has to add them together themselves.
 
 If we only get these two requirements done then the software still provides some use to the user
 
 ### Medium
 
-[[#UC3 Manage Dietary Requirements]]
-[[#UC4 Manage Expenses for the event]]
+[UC2: Manage Dietary Requirements](https://github.com/MystiriodisLykos/CS-690/issues/2) and [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
 
 As stated, both of these could be addressed through UC5 though not in the ideal way.
 These are refinements of the existing system.
 
 ### Low
 
-[[#UC1 Select Event]], the scenario didn't specify this needs to be reusable for other events.
+[UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5), the scenario didn't specify this needs to be reusable for other events.
 However, having this will more easily let the user plan additional events in the future.
 Without it they would need to re-install or manually remove everything from the existing event.
 
