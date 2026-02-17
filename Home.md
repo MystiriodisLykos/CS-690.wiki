@@ -1,17 +1,31 @@
 
 Business Requirement
 
-> This software will provide a CLI to help with event planning
+> This software will provide a CLI to help with event planning by providing a central place to keep track of all the information the user may need for the event.
 
 ```mermaid
 flowchart
+    direction RL
     subgraph E[Event Management]
         direction TB
         E_M([Manage Guests]) ~~~
         E_E([Manage Expenses]) ~~~
         E_N([Manage Notes])
     end
+
+    subgraph S[Event Selection]
+        direction TB
+        S_P([Select Event]) ~~~
+        S_C([Create Event])
+    end
+
+    Start[Start application] --> S
+    S_P --> E
+    S_C ~~~ E_E
 ```
+<!-- Using Mermaid instead of excalidraw so it is more easily modified in the future
+without the use of third party tools. Plus it is semi-interactive.
+Though it admittedly does not look as nice. -->
 Prototype GUI for individual event management
 
 ## Use Cases
@@ -26,6 +40,7 @@ Prototype GUI for individual event management
 
 - [FR6: The user can add Dietary Requirements to the Event or Guests](https://github.com/MystiriodisLykos/CS-690/issues/11)
 - [FR7: The user can see all Dietary Requirements for the Event](https://github.com/MystiriodisLykos/CS-690/issues/12)
+- [FR12: The user can remove Dietary Requirements from the Event or Guests](https://github.com/MystiriodisLykos/CS-690/issues/19)
 
 ### [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
 
@@ -36,6 +51,7 @@ Prototype GUI for individual event management
 
 - [FR4: The user can add Notes the Event and Guests](https://github.com/MystiriodisLykos/CS-690/issues/9)
 - [FR5: The user can see all Notes for the Event](https://github.com/MystiriodisLykos/CS-690/issues/10)
+- [FR14: The user can edit Notes](https://github.com/MystiriodisLykos/CS-690/issues/21)
 
 ### [UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5)
 
@@ -43,9 +59,15 @@ Prototype GUI for individual event management
 - [FR10: The user can create choose which Event to work on](https://github.com/MystiriodisLykos/CS-690/issues/16)
 - [FR11: The User can delete an Event](https://github.com/MystiriodisLykos/CS-690/issues/17)
 
+### [UC6: Todo Notes](https://github.com/MystiriodisLykos/CS-690/issues/22)
+
+- [FR15: The User can optional mark/unmark a Note as Todo](https://github.com/MystiriodisLykos/CS-690/issues/23)
+- [FR16: The User can list all Notes marked as a Todo](https://github.com/MystiriodisLykos/CS-690/issues/24)
+
 ### Non-Functional Requirements
 
 - [NFR1: The Notes, Expense, and Dietary Requirements systems should use a common underlying system](https://github.com/MystiriodisLykos/CS-690/issues/18)
+- [NFR2: The System should provide data backups](https://github.com/MystiriodisLykos/CS-690/issues/25)
 
 ## Prioritization of Requirements
 
@@ -60,6 +82,9 @@ e.g. Expenses can be notes the end user just has to add them together themselves
 
 If we only get these two requirements done then the software still provides some use to the user
 
+[NFR2: The System should provide data backups](https://github.com/MystiriodisLykos/CS-690/issues/25).
+Given that the data could be critical to the users plans and the planning is causing them lots of stress we need to make sure in the event of data corruption or them wanted to do a major revert they have backups available.
+
 ### Medium
 
 [UC2: Manage Dietary Requirements](https://github.com/MystiriodisLykos/CS-690/issues/2) and [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
@@ -68,6 +93,10 @@ As stated, both of these could be addressed through UC5 though not in the ideal 
 These are refinements of the existing system.
 
 ### Low
+
+[UC6: Todo Notes](https://github.com/MystiriodisLykos/CS-690/issues/22).
+Like UC2 and UC3 this seems like a refinement of the notes system.
+However, it is lower priority because it seems like dietary requirements and expenses are more important/urgent for the client then a more general todo list.
 
 [UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5), the scenario didn't specify this needs to be reusable for other events.
 However, having this will more easily let the user plan additional events in the future.
