@@ -1,0 +1,26 @@
+
+High level conceptual info for developers about *Why* the system is the way it is.
+
+# Why mermaid.js diagrams
+
+The main reason diagrams are made in [mermaid.js](https://mermaid.js.org/) is so that they are tracked in the wiki's git repo and we can edit it without needing a third party account.
+i.e. we don't need to have an account on another service to save/edit the diagram.
+
+GitHub renders the diagram in a vector based interactive window, allowing us to zoom in or move around complex diagrams with high visual fidelity.
+If we instead had pictures of another tool's rendered diagram we would need a very high resolution image for the same fidelity.
+Taking up more storage space then the mermaid diagram.
+
+It plays nice with all of GitHub's themes.
+e.g. When the user has a dark theme on the diagrams are rendered in a "dark mode".
+
+It scales appropriately to screens with different aspect ratios.
+
+## Why not use mermaid.js
+
+Its worth talking a little about the downsides or mermaid.js as well.
+If diagram alternative comes out in the future that has the advantages of mermaid.js and addresses these issues it may be worth switching.
+
+Unfortunately, positioning elements is pretty difficult and a skill in its own right, especially for non-flowchart diagrams.
+Typically, passable results can be achieved by changing the order elements are defined in and/or adding invisible links (`~~~`, only for flowcharts) but it's not ideal.
+
+In most diagram types there is no good way to add nodes directly on the diagram.
