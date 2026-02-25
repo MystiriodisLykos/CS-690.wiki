@@ -1,5 +1,5 @@
 
-The current domain model is made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts.md#why-mermaidjs-diagrams))
+The current domain model is made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams))
 The original *Visual Paradigm Online* model is [below](#original)
 
 ## Domain Model
