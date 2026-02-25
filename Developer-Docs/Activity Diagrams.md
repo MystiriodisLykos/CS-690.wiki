@@ -1,6 +1,8 @@
 
 The diagrams are made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams))
 
+#TODO: I think these diagrams need a distinction between a thing the system is doing, like saving data, and user interaction, like entering a name.
+
 ## [UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1)
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
