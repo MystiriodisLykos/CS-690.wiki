@@ -1,5 +1,9 @@
 
+The diagrams are made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams))
+
 ## [UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1)
+
+Once UC5 has been implemented this diagram assumes an event has already been selected.
 
 ```mermaid
 stateDiagram-v2
@@ -63,11 +67,13 @@ stateDiagram-v2
     option --> FR3 : Show Guests
     FR1 --> FR2
 
-    FR2 --> menu
-    FR3 --> menu
+%%    FR2 --> menu
+%%    FR3 --> menu
 ```
 
 ## [UC2: Manage Dietary Requirements](https://github.com/MystiriodisLykos/CS-690/issues/2)
+
+Once UC5 has been implemented this diagram assumes an event has already been selected.
 
 ```mermaid
 stateDiagram-v2
@@ -93,6 +99,7 @@ stateDiagram-v2
         select6 --> exists
         exists --> choice6
         choice6 --> enter : new
+        choice6 --> store6 : existing
         enter --> store6
     }
 
@@ -128,21 +135,71 @@ stateDiagram-v2
     emenu --> eoption : Action?
 
     goption --> FR13 : Remove Dietary Requirment
-    FR13 --> goption
+%%    FR13 --> goption
 
     goption --> FR6 : Add Dietary Requirment
     eoption --> FR6 : Add Dietary Requirment
 
     eoption --> FR7 : Show All Dietary Requirments
-    FR7 --> eoption
+%%    FR7 --> eoption
 ```
 
 ## [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
 
+Once UC5 has been implemented this diagram assumes an event has already been selected.
 
+```mermaid
+stateDiagram-v2
+    state manage <<choice>>
+    state eoption <<choice>>
+    other : Other Use Cases
+    emenu : Event Menu
+
+    eoption --> manage : Quit
+
+    state FR8 {
+        enter : Enter Expense info
+        store8 : Save Expense
+
+        [*] --> enter
+        enter --> store8
+        store8 --> [*]
+    }
+
+    state FR9 {
+        events : Get Event Expenses
+        show : Show Sum of Expenses
+
+        [*] --> events
+        events --> show
+        show --> [*]
+    }
+
+    state FR14 {
+        select14 : Select Expense to remove
+        store14 : Update Expense Data
+
+        [*] --> select14
+        select14 --> store14
+        store14 --> [*]
+    }
+
+    [*] --> manage : Select What to Manage
+
+    manage --> other : ...
+
+    manage --> emenu : Event
+    emenu --> eoption : Action?
+
+    eoption --> FR8 : Add Expense
+    eoption --> FR9 : Total Expenses
+    eoption --> FR14 : Remove Expense
+    %% FR7 --> eoption
+```
 
 ## [UC4: Note Management](https://github.com/MystiriodisLykos/CS-690/issues/4)
 
+Once UC5 has been implemented this diagram assumes an event has already been selected.
 ```mermaid
 stateDiagram-v2
     state manage <<choice>>
@@ -160,10 +217,15 @@ stateDiagram-v2
         enter : Enter New Note
         store4 : Save Note
 
+        state UC6_FR16 {
+            todo : Mark Todo or Not
+        }
+
         [*] --> select4 : In Guest Menu
         [*] --> enter : In Event Menu
         select4 --> enter
-        enter --> store4
+        enter --> UC6_FR16
+        UC6_FR16 --> store4
         store4 --> [*]
     }
 
@@ -217,11 +279,93 @@ stateDiagram-v2
 
 ## [UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5)
 
+```mermaid
+stateDiagram-v2
+    state pickE <<choice>>
+    pick : Pick Existing Event or Create
 
+    [*] --> pick
+    pick --> pickE
+
+    pickE --> FR10 : Create New
+    pickE --> FR11 : Existing
+
+    pickE --> [*] : Quit
+
+    state FR10 {
+        enter : Enter Event Name
+        create : Create New Event
+
+        [*] --> enter
+        enter --> create
+        create --> [*]
+    }
+
+    state FR11 {
+        state manage <<choice>>
+        other : Other Use Cases
+
+        state FR12 {
+            state confirmC <<choice>>
+            del : Delete Event
+
+            [*] --> confirmC : Confirm Deletion
+            confirmC --> del : Yes
+            confirmC --> [*] : No
+            del --> [*]
+        }
+
+        [*] --> manage : Select What to manage
+        manage --> other : ...
+        manage --> FR12 : Delete Event
+    }
+```
 
 ## [UC6: Todo Notes](https://github.com/MystiriodisLykos/CS-690/issues/22)
 
+Once UC5 has been implemented this diagram assumes an event has already been selected.
+```mermaid
+stateDiagram-v2
+    state manage <<choice>>
+    state option <<choice>>
+    other : Other Use Cases
+    menu : Note Menu
 
+    option --> manage : Quit
+
+    state FR16 {
+        select16 : Select Note
+        enter : Mark Todo or Note
+        store16 : Save Note
+
+        [*] --> select16
+        select16 --> enter
+        enter --> store16
+        store16 --> [*]
+    }
+
+    state FR17 {
+        guests : Get all Guest Notes
+        events : Get Event Notes
+        filter : Filter to only Todos
+        show : Show all found Notes
+
+        [*] --> guests
+        guests --> events
+        events --> filter
+        filter --> show
+        show --> [*]
+    }
+
+    [*] --> manage : Select What to Manage
+
+    manage --> other : ...
+    manage --> menu : Notes
+    menu --> option : Action?
+
+    option --> FR16 : Manage Todos
+    option --> FR17 : List Todos
+```
 
 # Rubric
 
