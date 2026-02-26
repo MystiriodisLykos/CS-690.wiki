@@ -77,6 +77,8 @@ stateDiagram-v2
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
 
+#TODO: Need to let Events remove requirements
+
 ```mermaid
 stateDiagram-v2
     state manage <<choice>>
@@ -202,6 +204,9 @@ stateDiagram-v2
 ## [UC4: Note Management](https://github.com/MystiriodisLykos/CS-690/issues/4)
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
+
+#TODO: Move Note Edit and Show to the Notes Submenu
+
 ```mermaid
 stateDiagram-v2
     state manage <<choice>>
