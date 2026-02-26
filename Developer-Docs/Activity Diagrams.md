@@ -369,6 +369,61 @@ stateDiagram-v2
     option --> FR17 : List Todos
 ```
 
+
+# UI
+
+#### Event Management
+
+```
+1) Guests
+2) Event
+3) Delete Event
+4) Notes
+5) Quit
+
+Select What to Manage:
+```
+
+##### Guest Menu
+
+```
+1) Invite Guest
+2) Show Guests
+3) Change Guest Attendance
+4) Add Dietary Requirement
+5) Remove Dietary Requirement
+6) Add Note
+7) Remove Note
+8) Quit
+
+Action?:
+```
+
+##### Event Menu
+
+```
+1) Add Dietary Requirement
+2) Show All Dietary Requirement
+3) Add Expense
+4) Remove Expense
+5) Total Expenses
+6) Add Note
+7) Show All Notes
+8) Quit
+
+Action?:
+```
+
+##### Note Menu
+
+```
+1) Manage Todos
+2) List Todos
+3) Quit
+
+Action?:
+```
+
 # Rubric
 
 > - Activity diagrams per each use case (5 pts) designed in Visual Paradigm Online and the final pictures put on a wiki page (3 pts)
