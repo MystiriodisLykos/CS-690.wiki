@@ -77,8 +77,6 @@ stateDiagram-v2
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
 
-#TODO: Need to let Events remove requirements
-
 ```mermaid
 stateDiagram-v2
     state manage <<choice>>
@@ -123,11 +121,16 @@ stateDiagram-v2
         remove : Select Restriction to Remove
         store13 : Update saved data
 
-        [*] --> select13
+        [*] --> select13 : In User Menu
+        [*] --> remove : In Event Menu
         select13 --> remove
         remove --> store13
         store13 --> [*]
     }
+
+    state joinR <<join>>
+    state joinA <<join>>
+    state join_ <<join>>
 
     [*] --> manage : Select What to Manage
 
@@ -138,14 +141,18 @@ stateDiagram-v2
     manage --> emenu : Event
     emenu --> eoption : Action?
 
-    goption --> FR13 : Remove Dietary Requirment
-%%    FR13 --> goption
+    goption --> joinR
+    eoption --> joinR
+    joinR --> FR13 : Remove Dietary Requirment
 
-    goption --> FR6 : Add Dietary Requirment
-    eoption --> FR6 : Add Dietary Requirment
+    eoption --> join_
+    join_ --> FR7 : Show All Dietary Requirments
 
-    eoption --> FR7 : Show All Dietary Requirments
-%%    FR7 --> eoption
+    goption --> joinA
+    eoption --> joinA
+    joinA --> FR6 : Add Dietary Requirment
+
+
 ```
 
 ## [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
