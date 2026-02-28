@@ -73,7 +73,7 @@ stateDiagram-v2
 
 #### Visual Paradigm Online
 
-![[UC1-Activity-vis.png]]
+![Domain Model](assets/UC1-Activity-vis.png)
 
 ## [UC2: Manage Dietary Requirements](https://github.com/MystiriodisLykos/CS-690/issues/2)
 
