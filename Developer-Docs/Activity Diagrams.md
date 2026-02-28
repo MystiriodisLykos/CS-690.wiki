@@ -1,7 +1,5 @@
 
-The diagrams are made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams))
-
-#TODO: I think these diagrams need a distinction between a thing the system is doing, like saving data, and user interaction, like entering a name.
+The diagrams are primarily made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams)) with *Visual Paradigm Online* images included as well, however the mermaid.js diagrams are the source of truth.
 
 ## [UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1)
 
@@ -72,6 +70,10 @@ stateDiagram-v2
 %%    FR2 --> menu
 %%    FR3 --> menu
 ```
+
+#### Visual Paradigm Online
+
+![[UC1-Activity-vis.png]]
 
 ## [UC2: Manage Dietary Requirements](https://github.com/MystiriodisLykos/CS-690/issues/2)
 
@@ -209,6 +211,10 @@ stateDiagram-v2
     %% FR7 --> eoption
 ```
 
+#### Visual Paradigm Online
+
+![[UC3-Activity-vis.png]]
+
 ## [UC4: Note Management](https://github.com/MystiriodisLykos/CS-690/issues/4)
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
@@ -344,6 +350,9 @@ stateDiagram-v2
     }
 ```
 
+#### Visual Paradigm Online
+![[UC5-Activity-vis.png]]
+
 ## [UC6: Todo Notes](https://github.com/MystiriodisLykos/CS-690/issues/22)
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
@@ -371,7 +380,7 @@ stateDiagram-v2
         guests : Get all Guest Notes
         events : Get Event Notes
         filter : Filter to only Todos
-        show : Show all found Notes
+        show : Show all found Todo Notes
 
         [*] --> guests
         guests --> events
@@ -390,6 +399,9 @@ stateDiagram-v2
     option --> FR17 : List Todos
 ```
 
+#### Visual Paradigm Online
+
+![[UC6-Activity-vis.png]]
 
 # UI
 
