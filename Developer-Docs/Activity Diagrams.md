@@ -412,8 +412,7 @@ Select What to Manage:
 4) Add Dietary Requirement
 5) Remove Dietary Requirement
 6) Add Note
-7) Remove Note
-8) Quit
+7) Quit
 
 Action?:
 ```
@@ -422,12 +421,12 @@ Action?:
 
 ```
 1) Add Dietary Requirement
-2) Show All Dietary Requirement
-3) Add Expense
-4) Remove Expense
-5) Total Expenses
-6) Add Note
-7) Show All Notes
+2) Remove Dietary Requirement
+3) Show All Dietary Requirement
+4) Add Expense
+5) Remove Expense
+6) Total Expenses
+7) Add Note
 8) Quit
 
 Action?:
@@ -438,7 +437,9 @@ Action?:
 ```
 1) Manage Todos
 2) List Todos
-3) Quit
+3) Remove Note
+4) Show All Notes
+5) Quit
 
 Action?:
 ```
