@@ -212,19 +212,20 @@ stateDiagram-v2
 
 Once UC5 has been implemented this diagram assumes an event has already been selected.
 
-#TODO: Move Note Edit and Show to the Notes Submenu
-
 ```mermaid
 stateDiagram-v2
     state manage <<choice>>
     state goption <<choice>>
     state eoption <<choice>>
+    state noption <<choice>>
     other : Other Use Cases
     gmenu : Guest Menu
     emenu : Event Menu
+    nmenu : Note Menu
 
     goption --> manage : Quit
     eoption --> manage : Quit
+    noption --> manage : Quit
 
     state FR4 {
         select4 : Select Guest
@@ -255,15 +256,13 @@ stateDiagram-v2
     }
 
     state FR15 {
-        select15 : Select Guest
         edit : Select Note to Edit
-        doEdit : Make Content Changes to Note
+        doEdit : Make Content Changes
         store15 : Update Data
         remove15 : Remove Note
         state choice15 <<choice>>
 
-        [*] --> select15
-        select15 --> edit
+        [*] --> edit
         edit --> doEdit
         doEdit --> choice15
         choice15 --> remove15 : All Content Removed
@@ -271,6 +270,10 @@ stateDiagram-v2
         remove15 --> store15
         store15 --> [*]
     }
+
+    state joinA <<join>>
+    state joinE <<join>>
+    state joinS <<join>>
 
     [*] --> manage : Select What to Manage
 
@@ -281,14 +284,18 @@ stateDiagram-v2
     manage --> emenu : Event
     emenu --> eoption : Action?
 
-    goption --> FR15 : edit Note
-    FR15 --> goption
+    manage --> nmenu : Notes
+    nmenu --> noption : Action?
 
-    goption --> FR4 : Add Note
-    eoption --> FR4 : Add Note
+    noption --> joinE
+    joinE --> FR15 : Edit Note
 
-    eoption --> FR5 : Show All Notes
-    FR5 --> eoption
+    goption --> joinA
+    eoption --> joinA
+    joinA --> FR4 : Add Note
+
+    noption --> joinS
+    joinS --> FR5 : Show All Notes
 ```
 
 ## [UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5)
