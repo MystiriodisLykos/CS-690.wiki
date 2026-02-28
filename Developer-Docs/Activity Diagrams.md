@@ -128,6 +128,7 @@ stateDiagram-v2
         store13 --> [*]
     }
 
+    %% Join nodes used to align the sub FRs
     state joinR <<join>>
     state joinA <<join>>
     state join_ <<join>>
@@ -271,6 +272,7 @@ stateDiagram-v2
         store15 --> [*]
     }
 
+    %% Join nodes used to align the sub FRs
     state joinA <<join>>
     state joinE <<join>>
     state joinS <<join>>
