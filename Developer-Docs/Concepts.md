@@ -15,6 +15,8 @@ e.g. When the user has a dark theme on the diagrams are rendered in a "dark mode
 
 It scales appropriately to screens with different aspect ratios.
 
+Text can be copied from it.
+
 ## Why not use mermaid.js
 
 Its worth talking a little about the downsides or mermaid.js as well.
