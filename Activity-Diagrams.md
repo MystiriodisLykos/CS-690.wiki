@@ -213,7 +213,7 @@ stateDiagram-v2
 
 #### Visual Paradigm Online
 
-![[UC3-Activity-vis.png]]
+![UC3 Visual Paradigm Model](assets/UC3-Activity-vis.png)
 
 ## [UC4: Note Management](https://github.com/MystiriodisLykos/CS-690/issues/4)
 
@@ -351,7 +351,8 @@ stateDiagram-v2
 ```
 
 #### Visual Paradigm Online
-![[UC5-Activity-vis.png]]
+
+![UC5 Visual Paradigm Model](assets/UC5-Activity-vis.png)
 
 ## [UC6: Todo Notes](https://github.com/MystiriodisLykos/CS-690/issues/22)
 
@@ -401,7 +402,7 @@ stateDiagram-v2
 
 #### Visual Paradigm Online
 
-![[UC6-Activity-vis.png]]
+![UC6 Visual Paradigm Model](assets/UC6-Activity-vis.png)
 
 # UI
 
