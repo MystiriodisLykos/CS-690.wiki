@@ -1,5 +1,6 @@
 
-The diagrams are primarily made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams)) with *Visual Paradigm Online* images included as well, however the mermaid.js diagrams are the source of truth.
+The diagrams are primarily made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams)).
+*Visual Paradigm Online* images included as well, however the mermaid.js diagrams are the source of truth.
 
 ## [UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1)
 
@@ -93,9 +94,9 @@ stateDiagram-v2
 
     state FR6 {
         select6 : Select Guest
-        exists : Select Existing Restriction or new
-        enter : Enter New Restriction
-        store6 : Save Restriction
+        exists : Select Existing Requirement or new
+        enter : Enter New Requirement
+        store6 : Save Requirement
         state choice6 <<choice>>
 
         [*] --> select6 : In Guest Menu
@@ -108,9 +109,9 @@ stateDiagram-v2
     }
 
     state FR7 {
-        guests : Get all Guest Restrictions
-        events : Get Event Restrictions
-        show : Show all found Restrictions
+        guests : Get all Guest Requirements
+        events : Get Event Requirements
+        show : Show all found Requirements
 
         [*] --> guests
         guests --> events
@@ -120,7 +121,7 @@ stateDiagram-v2
 
     state FR13 {
         select13 : Select Guest
-        remove : Select Restriction to Remove
+        remove : Select Requirement to Remove
         store13 : Update saved data
 
         [*] --> select13 : In User Menu
@@ -146,17 +147,21 @@ stateDiagram-v2
 
     goption --> joinR
     eoption --> joinR
-    joinR --> FR13 : Remove Dietary Requirment
+    joinR --> FR13 : Remove Dietary Requirement
 
     eoption --> join_
-    join_ --> FR7 : Show All Dietary Requirments
+    join_ --> FR7 : Show All Dietary Requirements
 
     goption --> joinA
     eoption --> joinA
-    joinA --> FR6 : Add Dietary Requirment
+    joinA --> FR6 : Add Dietary Requirement
 
 
 ```
+
+#### Visual Paradigm Online
+
+![UC2 Visual Paradigm Model](assets/UC2-Activity-vis.png)
 
 ## [UC3: Expense Management](https://github.com/MystiriodisLykos/CS-690/issues/3)
 
@@ -239,6 +244,7 @@ stateDiagram-v2
         enter : Enter New Note
         store4 : Save Note
 
+        UC6_FR16 : UC6-FR16
         state UC6_FR16 {
             todo : Mark Todo or Not
         }
@@ -305,6 +311,10 @@ stateDiagram-v2
     noption --> joinS
     joinS --> FR5 : Show All Notes
 ```
+
+#### Visual Paradigm Online
+
+![UC4 Visual Paradigm Model](assets/UC4-Activity-vis.png)
 
 ## [UC5: Multi-Event System](https://github.com/MystiriodisLykos/CS-690/issues/5)
 
