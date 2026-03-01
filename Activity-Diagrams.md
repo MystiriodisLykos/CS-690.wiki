@@ -470,6 +470,16 @@ Action?:
 Action?:
 ```
 
+##### Event Selection Menu
+
+```
+1) Event 1
+2) Event 2
+C) Create New
+
+Pick Existing Event or Create New (C):
+```
+
 # Rubric
 
 > - Activity diagrams per each use case (5 pts) designed in Visual Paradigm Online and the final pictures put on a wiki page (3 pts)
