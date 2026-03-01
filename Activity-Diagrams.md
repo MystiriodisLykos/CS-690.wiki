@@ -1,6 +1,6 @@
 
 The diagrams are primarily made in [mermaid.js](https://mermaid.js.org/) ([Why Mermaid.js](Concepts#why-mermaidjs-diagrams)).
-*Visual Paradigm Online* images included as well, however the mermaid.js diagrams are the source of truth.
+*Visual Paradigm Online* images included as well.
 
 ## [UC1: Guest Management](https://github.com/MystiriodisLykos/CS-690/issues/1)
 
@@ -14,6 +14,13 @@ stateDiagram-v2
     menu : Guest Menu
 
     option --> manage : Quit
+
+    state FR3 {
+        show : Show All Guests
+
+        [*] --> show
+        show --> [*]
+    }
 
     state FR1 {
         new : Enter Guest's Name
@@ -36,8 +43,10 @@ stateDiagram-v2
         add --> [*]
     }
 
+    pick : Pick Guest
+
     state FR2 {
-        update : Guest Attendance
+        update : Pick Guest Attendance
         state update_choice <<choice>>
         attend : Set new Attendance
 
@@ -50,13 +59,6 @@ stateDiagram-v2
         attend --> [*]
     }
 
-    state FR3 {
-        show : Show All Guests
-
-        [*] --> show
-        show --> [*]
-    }
-
     [*] --> manage : Select What to Manage
 
     manage --> other : ...
@@ -64,12 +66,11 @@ stateDiagram-v2
     menu --> option : Action?
 
     option --> FR1 : Invite Guest
-    option --> FR2 : Change Guest Attendance
+    option --> pick : Change Guest Attendance
+    pick --> FR2
     option --> FR3 : Show Guests
     FR1 --> FR2
 
-%%    FR2 --> menu
-%%    FR3 --> menu
 ```
 
 #### Visual Paradigm Online
@@ -378,7 +379,7 @@ stateDiagram-v2
 
     state FR16 {
         select16 : Select Note
-        enter : Mark Todo or Note
+        enter : Mark Todo or Not
         store16 : Save Note
 
         [*] --> select16
