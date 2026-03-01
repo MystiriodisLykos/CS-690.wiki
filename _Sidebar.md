@@ -7,7 +7,7 @@
 - [Concepts](Concepts)
     - [Architecture](Architecture)
     - [Domain Model](Domain-Model)
-    - [[Activity Diagrams]]
+    - [Activity Diagrams](Activity-Diagrams)
 
 ---
 
