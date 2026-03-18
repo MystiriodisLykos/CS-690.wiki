@@ -35,3 +35,8 @@ Typically, passable results can be achieved by changing the order elements are d
 Having arrows that flow "backwards" in relation to rest of the diagram is mostly impossible, for most diagram types.
 
 In most diagram types there is no good way to add notes directly on the diagram.
+
+# Why are names just a string
+
+Basically because of this article, [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/).
+Using a plain string lets the user use any naming convention that may be appropriate for them.

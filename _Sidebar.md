@@ -13,4 +13,5 @@
 
 ## User Documentation
 
-Currently none
+- How Tos
+    - [How To: Invite A Guest](How-To-Invite-A-Guest)
