@@ -32,7 +32,7 @@ And the *View* shows the Domain Data in the user interface.
 
 The *Controller* is a little more complicated.
 It is responsible for the direct user interaction.
-It translates the interactions into requests for some piece of domain data consistent with the [Use Cases](Dev-Home.md#use-case) and passes the domain data the *Viewer*.
+It translates the interactions into requests for some piece of domain data consistent with the [Use Cases](Dev-Home#use-case) and passes the domain data the *Viewer*.
 And it can go can back and forth with the user to control the user interface requesting *Specification*.
 i.e. The controller might not have enough information currently to form a coherent piece of Domain Data, so it can ask the User to *Specify* something or add additional information.
 

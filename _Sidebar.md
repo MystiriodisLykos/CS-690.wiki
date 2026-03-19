@@ -10,7 +10,7 @@
 
 ---
 
-## [Developer Home](Dev-Home.md)
+## [Developer Home](Dev-Home)
 
 - Tutorial
     - [Developer Setup](Tutorial-Developer-Setup)
