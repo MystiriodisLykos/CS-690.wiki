@@ -7,7 +7,7 @@ To add a Note to the Event:
 1. Type the note you want and press enter to save.
 
 To add a Note to a Guest:
-1. First you must have at least one [invited guest](User-Docs/How-To-Invite-A-Guest).
+1. First you must have at least one [invited guest](How-To-Invite-A-Guest).
 2. From the Guest Management menu, select "Invite a Guest".
 3. In the list of invited Guests, select the one you want to add a Note too.
 4. Type the note you want and press enter to save.
