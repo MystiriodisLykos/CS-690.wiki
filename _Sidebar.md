@@ -1,19 +1,24 @@
-## [[Home]]
+
+## [User Documentation](Home)
+
+- Tutorial
+    - [Install/Deployment Guide](Tutorial-Install)
+- How Tos
+    - [How To: Invite A Guest](How-To-Invite-A-Guest)
+    - [How To: Add Notes](How-To-Add-A-Note)
+    - [How To: Show Notes](How-To-Show-All-Notes)
 
 ---
 
-## Developer Documentation
+## [Developer Home](Dev-Home.md)
 
+- Tutorial
+    - [Developer Setup](Tutorial-Developer-Setup)
+- How Tos
+    - [How To Make A Release](How-To-Make-A-Release)
 - [Concepts](Concepts)
     - [Architecture](Architecture)
     - [Domain Model](Domain-Model)
     - [Activity Diagrams](Activity-Diagrams)
 
 ---
-
-## User Documentation
-
-- How Tos
-    - [How To: Invite A Guest](How-To-Invite-A-Guest)
-    - [How To: Add Notes](How-To-Add-A-Note)
-    - [How To: Show Notes](How-To-Show-All-Notes)
