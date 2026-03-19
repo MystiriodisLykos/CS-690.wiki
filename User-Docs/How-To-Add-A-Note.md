@@ -12,4 +12,4 @@ To add a Note to a Guest:
 3. In the list of invited Guests, select the one you want to add a Note too.
 4. Type the note you want and press enter to save.
 
-To see what notes you've made refer to: [How To: Show Notes](How-To-Show-All-Noes)
+To see what notes you've made refer to: [How To: Show Notes](How-To-Show-All-Notes)
