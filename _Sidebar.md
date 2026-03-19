@@ -15,3 +15,4 @@
 
 - How Tos
     - [How To: Invite A Guest](How-To-Invite-A-Guest)
+    - [How To: Add Notes](How-To-Add-A-Note)
