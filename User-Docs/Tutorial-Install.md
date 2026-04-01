@@ -4,7 +4,12 @@ aliases:
 This page explains how to install/deploy the software to a system.
 
 Prerequisites:
-- Install .NET SDK Version 10 or greater from [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or your package manager of choice.
+- Install .NET SDK Version 10 or greater from [.NET SDK](https://dotnet.microsoft.com/en-us/download) or your package manager of choice.
+- One of the following installed and on your `PATH`.
+    - vscode (as the command `code`)
+    - notepad
+    - emacs
+    - vi
 
 To do this task:
 
@@ -14,6 +19,6 @@ To do this task:
 The software is now installed.
 
 To run the application:
-- Navigate to where you extracted `EventPlanner.zip`, and run the `EventPlanner-cli` executable.
+- Navigate to where you extracted `EventPlanner.zip`, and run the `EventPlanner-cli` executable or `dotnet EventPlanner-cli.dll`
 
 For usage instruction return to the [User Home](Home).

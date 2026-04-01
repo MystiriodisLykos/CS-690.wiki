@@ -15,4 +15,5 @@ To add a Note to a Guest:
 4. Type the note you want and press enter to save.
    Leaving the note blank will leave without creating a new note.
 
-To see what notes you've made refer to: [How To: Show Notes](How-To-Show-All-Notes)
+To see what notes you've made refer to: [How To: Show Notes](How-To-Show-All-Notes).
+Or if you want to edit your notes, go to [How To: Edit A Notes](How-To-Edit-Notes)
