@@ -12,6 +12,8 @@ To edit a Note do the following:
 2. The note should open in an editor of some kind, if it does not please see above an ensure you have an appropriate editor available.
 3. In the editor, make you changes.
    Removing all text from the note will delete the note.
-4. Save an close the editor.
+4. Save and close the editor.
 
 After editing the note you should be back at the Notes Management Menu.
+
+To see all notes with your edits see: [How To: Show Notes](How-To-Show-All-Notes).
