@@ -8,3 +8,4 @@ Please see below for information the project setup and usage.
     - [How To: Add Notes](How-To-Add-A-Note)
     - [How To: Show Notes](How-To-Show-All-Notes)
     - [How To: Edit A Notes](How-To-Edit-Notes)
+    - [How To: Dietary Requirements](How-To-Add-A-Dietary-Requirement)
