@@ -26,3 +26,5 @@ To add a Note to a Guest:
 3. If you picked "Add New", an editor should launch.
 4. In the editor describe the dietary requirement.
 5. Save and close the editor.
+
+To see all dietary requirements added to the guest or events as a whole refer to: [How To: See All Dietary Requirements](How-To-See-All-Dietary-Requirements).
