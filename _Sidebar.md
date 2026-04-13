@@ -6,6 +6,7 @@
 - How Tos
     - [How To: Invite A Guest](How-To-Invite-A-Guest)
     - [How To: Change The Status Of An Invitation](How-To-Change-The-Status-Of-An-Invitation)
+    - [How To: See The Status Of All Invitations](How-To-See-The-Status-Of-All-Invitations)
     - [How To: Add Notes](How-To-Add-A-Note)
     - [How To: Show Notes](How-To-Show-All-Notes)
     - [How To: Edit A Notes](How-To-Edit-Notes)

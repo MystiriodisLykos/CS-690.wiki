@@ -12,3 +12,4 @@ To invite a Guest:
 
 You should be back at the Guest Management menu at this point ready to continue doing some other action.
 To change a guests invitation status refer to [How To: Change The Status Of An Invitation](How-To-Change-The-Status-Of-An-Invitation)
+To see the status of all invitations refer to [How To: See The Status Of All Invitations](How-To-See-The-Status-Of-All-Invitations)
