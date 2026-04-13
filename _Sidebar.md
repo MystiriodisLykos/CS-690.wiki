@@ -5,10 +5,12 @@
     - [Install/Deployment Guide](Tutorial-Install)
 - How Tos
     - [How To: Invite A Guest](How-To-Invite-A-Guest)
+    - [How To: Change The Status Of An Invitation](How-To-Change-The-Status-Of-An-Invitation)
     - [How To: Add Notes](How-To-Add-A-Note)
     - [How To: Show Notes](How-To-Show-All-Notes)
     - [How To: Edit A Notes](How-To-Edit-Notes)
     - [How To: Dietary Requirements](How-To-Add-A-Dietary-Requirement)
+    - [How To: See All Dietary Requirements](How-To-See-All-Dietary-Requirements)
 
 ---
 
