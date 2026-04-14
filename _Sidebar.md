@@ -12,6 +12,9 @@
     - [How To: Edit A Notes](How-To-Edit-Notes)
     - [How To: Dietary Requirements](How-To-Add-A-Dietary-Requirement)
     - [How To: See All Dietary Requirements](How-To-See-All-Dietary-Requirements)
+    - [How To: Add An Expense](How-To-Add-An-Expense)
+    - [How To: Remove An Expense](How-To-Remove-An-Expense)
+    - [How To: See Total Expenses](How-To-See-Total-Expenses)
 
 ---
 
