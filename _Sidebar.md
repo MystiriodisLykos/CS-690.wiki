@@ -16,6 +16,7 @@
         - [How To: See Todos](How-To-See-Todos)
     - Dietary Requirements
         - [How To: Add Dietary Requirements](How-To-Add-A-Dietary-Requirement)
+        - [How To: Remove A Dietary Requirement](How-To-Remove-A-Dietary-Requirement)
         - [How To: See All Dietary Requirements](How-To-See-All-Dietary-Requirements)
     - Expense Management
         - [How To: Add An Expense](How-To-Add-An-Expense)

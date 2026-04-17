@@ -28,3 +28,4 @@ To add a Note to a Guest:
 5. Save and close the editor.
 
 To see all dietary requirements added to the guest or events as a whole refer to: [How To: See All Dietary Requirements](How-To-See-All-Dietary-Requirements).
+If you want to remove a requirement you added to the guest see: [How To: Remove A Dietary Requirement](How-To-Remove-A-Dietary-Requirement)
