@@ -19,6 +19,7 @@ To add a Note to the Event:
     2. Save and close the editor.
 3. If an editor could not be launched you will be prompted in the console.
     1. Type the note you want and press enter to save.
+4. Pick if this note is a Todo Note or not.
 
 To add a Note to a Guest:
 1. First you must have at least one [invited guest](How-To-Invite-A-Guest).
@@ -29,6 +30,8 @@ To add a Note to a Guest:
     2. Save and close the editor.
 3. If an editor could not be launched you will be prompted in the console.
     1. Type the note you want and press enter to save.
+4. Pick if this note is a Todo Note or not.
 
 To see what notes you've made refer to: [How To: Show Notes](How-To-Show-All-Notes).
-Or if you want to edit your notes, go to [How To: Edit A Notes](How-To-Edit-Notes)
+Or if you want to edit your notes, go to [How To: Edit A Notes](How-To-Edit-Notes).
+To manage which notes are todo notes refer to [How To: Manage Todos](How-To-Manage-Todos).
