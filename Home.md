@@ -5,7 +5,7 @@ Please see below for information the project setup and usage.
     - [Install/Deployment Guide](Tutorial-Install)
 - How Tos
     - Event Management
-        - [How To: Create An Event](How-To-Create-An-Event.md)
+        - [How To: Create An Event](How-To-Create-An-Event)
         - [How To: Select Event](How-To-Select-Event)
         - [How To: Delete An Event](How-To-Delete-An-Event)
     - Guest Management
