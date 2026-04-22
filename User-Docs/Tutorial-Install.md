@@ -21,5 +21,5 @@ The software is now installed.
 To run the application:
 - Navigate to where you extracted `EventPlanner.zip`, and run the `EventPlanner-cli` executable or `dotnet EventPlanner-cli.dll`
 
-See [How To: Create An Event](How-To-Create-An-Event.md) for the initial setup.
+See [How To: Create An Event](How-To-Create-An-Event) for the initial setup.
 For general usage instruction return to the [User Home](Home).
